@@ -1,32 +1,35 @@
+# Donna French
 
-# Hi, I'm Donna 👋
+*Senior Security Engineer · Security engineering and systems design*
 
-Senior Security Engineer focused on building practical security solutions across cloud, identity, endpoints, and security operations.
+## Curiosity drives engineering.
 
-My day-to-day work includes Microsoft security technologies, AWS, endpoint security, vulnerability management, and security automation. I especially enjoy taking repetitive or messy security problems and turning them into something automated and repeatable.
+I build security systems that make it easier to see what’s happening, decide what matters, and act on it. My work spans cloud, identity, endpoints, vulnerability management, and security operations. I use PowerShell and Python to make recurring work easier to run, review, and repeat.
 
-## 🔐 Areas I Work In
+---
 
-- Security Engineering & Automation
-- Microsoft Entra ID / Microsoft 365 Security
-- Endpoint Security & Management
-- AWS & Cloud Security
-- Identity & Access Management
-- Detection & Incident Response
-- PowerShell & Python Automation
+## Engineering focus
 
-## 🛠️ Current Projects
+**Security observability** · Bring endpoint health, asset inventory, and vulnerability findings together so operators can see what needs attention.
 
-I'm using this GitHub to share security automations, tools, lab projects, and documentation that may be useful to other security and IT professionals.
+**Operational automation** · Turn repetitive tasks into auditable workflows with clear validation and recovery steps.
 
-Currently working on:
-- NinjaOne security and endpoint automations
-- PowerShell security tooling
-- Python security automation
-- Cloud security labs
-- Active Directory / Windows security lab
+**Cloud and identity** · Work across Microsoft Entra ID, Microsoft 365, AWS, and endpoint security, with a focus on access management, detection, and incident response.
+
+**Applied AI** · Explore how agent identity and scoped permissions fit into enterprise security.
+
+## From the engineering journal
+
+### What should a security dashboard actually tell us?
+
+Start with a question someone has to answer on shift. If an endpoint stops reporting, show when it last checked in, who owns it, and what evidence supports the next action.
+
+## On the workbench
+
+- NinjaOne endpoint automation and security tooling in PowerShell and Python
+- Cloud security labs and an Active Directory / Windows security lab
 - Wazuh and security monitoring
 
-## 📫 Connect
+---
 
-- LinkedIn: [Donna French](https://www.linkedin.com/in/dgfrench)
+[Connect on LinkedIn](https://www.linkedin.com/in/dgfrench)
