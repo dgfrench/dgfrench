@@ -1,6 +1,6 @@
 # Donna French
 
-*Senior Security Engineer · Security engineering and systems design*
+*Senior Security Engineer · Systems Design · Automation · AI*
 
 ## Curiosity drives engineering.
 
